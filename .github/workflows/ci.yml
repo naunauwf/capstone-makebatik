@@ -1,0 +1,76 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    name: Typecheck, Lint, Build, and API Smoke Check
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+
+      - name: Setup Bun
+        uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: '1.4.4'
+
+      - name: Install dependencies
+        run: bun install --frozen-lockfile
+
+      - name: Typecheck shared package
+        run: bun run typecheck:shared
+
+      - name: Typecheck frontend
+        run: bun run typecheck:web
+
+      - name: Typecheck backend
+        run: bun run typecheck:api
+
+      - name: Lint frontend
+        run: bun run lint:web
+
+      - name: Lint backend
+        run: bun run lint:api
+
+      - name: Build frontend
+        run: bun run build:web
+
+      - name: Smoke test API health endpoint
+        env:
+          PORT: '3000'
+          WEB_ORIGIN: 'http://localhost:5173'
+        run: |
+          bun run --cwd apps/api start > /tmp/api.log 2>&1 &
+          API_PID=$!
+          trap 'kill "$API_PID" 2>/dev/null || true' EXIT
+
+          for i in $(seq 1 30); do
+            if curl -sf http://localhost:3000/api/health >/dev/null 2>&1; then
+              break
+            fi
+            sleep 0.3
+          done
+
+          curl -sf -H "Origin: http://localhost:5173" http://localhost:3000/api/health | grep -q '"status":"ok"'
