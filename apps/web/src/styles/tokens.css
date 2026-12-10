@@ -1,0 +1,20 @@
+:root {
+  --bg-page: #faf7f2;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f3ede3;
+  --text-primary: #1f1a17;
+  --text-secondary: #5c5148;
+  --border-default: #e2d8ca;
+  --accent-primary: #7a4b2a;
+  --accent-primary-hover: #623b20;
+  --status-ok-bg: #e7f4ea;
+  --status-ok-text: #1c6b34;
+  --status-warn-bg: #fdf2dc;
+  --status-warn-text: #85580a;
+  --status-err-bg: #fde8e8;
+  --status-err-text: #9b1c1c;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --shadow-sm: 0 2px 8px rgba(31, 26, 23, 0.06);
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}

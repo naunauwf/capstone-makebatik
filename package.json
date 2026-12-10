@@ -1,0 +1,17 @@
+{
+  "name": "@batik-ai/monorepo",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:web": "bun run --filter '@batik-ai/web' dev",
+    "dev:api": "bun run --filter '@batik-ai/api' dev",
+    "build:web": "bun run --filter '@batik-ai/web' build",
+    "typecheck:web": "bun run --filter '@batik-ai/web' typecheck",
+    "typecheck:api": "bun run --filter '@batik-ai/api' typecheck",
+    "typecheck:shared": "bun run --filter '@batik-ai/shared' typecheck",
+    "lint:web": "bun run --filter '@batik-ai/web' lint"
+  }
+}
