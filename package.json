@@ -12,6 +12,7 @@
     "typecheck:web": "bun run --filter '@batik-ai/web' typecheck",
     "typecheck:api": "bun run --filter '@batik-ai/api' typecheck",
     "typecheck:shared": "bun run --filter '@batik-ai/shared' typecheck",
-    "lint:web": "bun run --filter '@batik-ai/web' lint"
+    "lint:web": "bun run --filter '@batik-ai/web' lint",
+    "lint:api": "bun run --filter '@batik-ai/api' lint"
   }
 }
