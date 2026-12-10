@@ -46,7 +46,7 @@ Fondasi aplikasi web untuk **generate desain/motif batik berdasarkan prompt peng
 ## Dependency Eksternal
 
 - **`react`, `react-dom`, `vite`, `@vitejs/plugin-react`**: UI library dan bundler frontend modern.
-- **`oxlint`**: Linter cepat bawaan template Vite untuk `apps/web`.
+- **`oxlint`**: Linter cepat yang digunakan secara konsisten untuk `apps/web` dan `apps/api`.
 - **`elysia`, `@elysiajs/cors`**: Framework HTTP type-safe untuk Bun beserta plugin CORS resmi.
 - **`typescript`, `@types/bun`, `@types/react`, `@types/react-dom`, `@types/node`**: Type checking ketat di seluruh workspace.
 
@@ -93,6 +93,7 @@ bun run typecheck:shared
 bun run typecheck:web
 bun run typecheck:api
 bun run lint:web
+bun run lint:api
 bun run build:web
 ```
 
