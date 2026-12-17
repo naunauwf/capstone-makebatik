@@ -1,0 +1,157 @@
+import genResult1 from '../assets/figma/gen-result-1.png';
+import genResult2 from '../assets/figma/gen-result-2.png';
+import genResult3 from '../assets/figma/gen-result-3.png';
+import genResult4 from '../assets/figma/gen-result-4.png';
+import motifBungaSari from '../assets/figma/motif-bunga-sari.png';
+import motifKawungVariasi from '../assets/figma/motif-kawung-variasi.png';
+import motifLarasSekar from '../assets/figma/motif-laras-sekar.png';
+import motifParangModern from '../assets/figma/motif-parang-modern.png';
+import simMatch1 from '../assets/figma/sim-match-1.png';
+import simMatch2 from '../assets/figma/sim-match-2.png';
+import simMatch3 from '../assets/figma/sim-match-3.png';
+import simUploadedSample from '../assets/figma/sim-uploaded-sample.png';
+import sketchSample from '../assets/figma/sketch-sample.png';
+
+export type NavSectionId =
+  | 'dashboard'
+  | 'generator'
+  | 'similarity'
+  | 'information'
+  | 'mockup'
+  | 'designs'
+  | 'history'
+  | 'favorites'
+  | 'help'
+  | 'feedback'
+  | 'settings';
+
+export const SECTION_PATHS: Record<NavSectionId, string> = {
+  dashboard: '/',
+  generator: '/generator',
+  similarity: '/similarity',
+  information: '/information',
+  mockup: '/mockup',
+  designs: '/designs',
+  history: '/history',
+  favorites: '/favorites',
+  help: '/help',
+  feedback: '/feedback',
+  settings: '/settings',
+};
+
+export interface RecentProjectItem {
+  id: string;
+  title: string;
+  updatedLabel: string;
+  image: string;
+}
+
+export interface GeneratedSampleItem {
+  id: string;
+  title: string;
+  image: string;
+}
+
+export interface SimilarityMatchItem {
+  id: string;
+  title: string;
+  origin: string;
+  similarityPercent: number;
+  image: string;
+}
+
+export const RECENT_PROJECTS: RecentProjectItem[] = [
+  {
+    id: 'bunga-sari',
+    title: 'Motif Bunga Sari',
+    updatedLabel: '2 jam lalu',
+    image: motifBungaSari,
+  },
+  {
+    id: 'parang-modern',
+    title: 'Parang Modern',
+    updatedLabel: 'Kemarin',
+    image: motifParangModern,
+  },
+  {
+    id: 'laras-sekar',
+    title: 'Laras Sekar',
+    updatedLabel: '3 hari lalu',
+    image: motifLarasSekar,
+  },
+  {
+    id: 'kawung-variasi',
+    title: 'Kawung Variasi',
+    updatedLabel: '5 hari lalu',
+    image: motifKawungVariasi,
+  },
+];
+
+export const GENERATOR_SAMPLE_RESULTS: GeneratedSampleItem[] = [
+  {
+    id: 'gen-1',
+    title: 'Motif Batik Bunga Emas di Biru Navy',
+    image: genResult1,
+  },
+  {
+    id: 'gen-2',
+    title: 'Pola Batik Bunga Elegan Bernuansa Navy',
+    image: genResult2,
+  },
+  {
+    id: 'gen-3',
+    title: 'Pola Batik Bunga Ornamental Navy',
+    image: genResult3,
+  },
+  {
+    id: 'gen-4',
+    title: 'Pola Batik Bunga dan Gelombang Parang',
+    image: genResult4,
+  },
+];
+
+export const GENERATOR_STYLES = ['Tradisional'] as const;
+
+export const GENERATOR_THEMES = ['Flora (Tumbuhan)'] as const;
+
+export const GENERATOR_COMPLEXITIES = ['Sederhana', 'Sedang', 'Detail'] as const;
+
+export const GENERATOR_PALETTE = [
+  { id: 'navy', hex: '#14213D' },
+  { id: 'gold', hex: '#D19C50' },
+  { id: 'cream', hex: '#F1DDBF' },
+  { id: 'sogan', hex: '#91602E' },
+  { id: 'mahogany', hex: '#895126' },
+] as const;
+
+export const SIMILARITY_DEFAULT_PREVIEW = {
+  fileName: 'Motif_ayu.png',
+  sizeLabel: '1,2 MB',
+  image: simUploadedSample,
+};
+
+export const SIMILARITY_SAMPLE_MATCHES: SimilarityMatchItem[] = [
+  {
+    id: 'sakar-arum',
+    title: 'Motif Sakar Arum',
+    origin: 'Yogyakarta',
+    similarityPercent: 72,
+    image: simMatch1,
+  },
+  {
+    id: 'kenangan',
+    title: 'Motif Kenangan',
+    origin: 'Solo',
+    similarityPercent: 68,
+    image: simMatch2,
+  },
+  {
+    id: 'solo-luhur',
+    title: 'Motif Solo Luhur',
+    origin: 'Pekalongan',
+    similarityPercent: 61,
+    image: simMatch3,
+  },
+];
+
+export { sketchSample };
