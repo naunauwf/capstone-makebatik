@@ -1,6 +1,6 @@
 # MakeBatik AI - Frontend
 
-Aplikasi web frontend untuk eksplorasi, pembuatan, dan pemeriksaan kemiripan desain motif batik berbasis **React + TypeScript + Vite**.
+Aplikasi web frontend untuk pembuatan/generate motif batik, dan pemeriksaan (similarity) kemiripan desain motif batik.
 
 ## Struktur Repository
 
@@ -25,7 +25,6 @@ Aplikasi web frontend untuk eksplorasi, pembuatan, dan pemeriksaan kemiripan des
 
 - **React 19** + **TypeScript** + **Vite**
 - **React Router** (`react-router-dom`) untuk routing client-side (`/`, `/generator`, `/similarity`, `/information`)
-- **@fontsource/poppins** untuk bundling font Poppins secara lokal
 - **oxlint** untuk linting TypeScript & React
 
 ## Prasyarat & Instalasi
