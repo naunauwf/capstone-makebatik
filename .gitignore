@@ -43,3 +43,6 @@ coverage/
 
 # sh
 test.sh
+
+# docs
+*.pdf

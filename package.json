@@ -1,18 +1,18 @@
 {
-  "name": "@batik-ai/monorepo",
+  "name": "@batik-ai/frontend",
   "private": true,
   "workspaces": [
-    "apps/*",
-    "packages/*"
+    "apps/web"
   ],
   "scripts": {
+    "dev": "bun run --filter '@batik-ai/web' dev",
     "dev:web": "bun run --filter '@batik-ai/web' dev",
-    "dev:api": "bun run --filter '@batik-ai/api' dev",
+    "build": "bun run --filter '@batik-ai/web' build",
     "build:web": "bun run --filter '@batik-ai/web' build",
+    "typecheck": "bun run --filter '@batik-ai/web' typecheck",
     "typecheck:web": "bun run --filter '@batik-ai/web' typecheck",
-    "typecheck:api": "bun run --filter '@batik-ai/api' typecheck",
-    "typecheck:shared": "bun run --filter '@batik-ai/shared' typecheck",
+    "lint": "bun run --filter '@batik-ai/web' lint",
     "lint:web": "bun run --filter '@batik-ai/web' lint",
-    "lint:api": "bun run --filter '@batik-ai/api' lint"
+    "preview": "bun run --filter '@batik-ai/web' preview"
   }
 }
