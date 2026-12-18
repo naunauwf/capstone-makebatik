@@ -2,10 +2,19 @@ import genResult1 from '../assets/figma/gen-result-1.png';
 import genResult2 from '../assets/figma/gen-result-2.png';
 import genResult3 from '../assets/figma/gen-result-3.png';
 import genResult4 from '../assets/figma/gen-result-4.png';
+import mockupShirt3d from '../assets/figma/mockup-shirt-3d.png';
+import motifBuketan from '../assets/figma/motif-buketan.png';
 import motifBungaSari from '../assets/figma/motif-bunga-sari.png';
+import motifKawung from '../assets/figma/motif-kawung.png';
 import motifKawungVariasi from '../assets/figma/motif-kawung-variasi.png';
 import motifLarasSekar from '../assets/figma/motif-laras-sekar.png';
+import motifMegaMendung from '../assets/figma/motif-mega-mendung.png';
+import motifParang from '../assets/figma/motif-parang.png';
 import motifParangModern from '../assets/figma/motif-parang-modern.png';
+import motifSakarArum from '../assets/figma/motif-sakar-arum.png';
+import motifSakarJagad from '../assets/figma/motif-sakar-jagad.png';
+import motifSolo from '../assets/figma/motif-solo.png';
+import motifTruntum from '../assets/figma/motif-truntum.png';
 import simMatch1 from '../assets/figma/sim-match-1.png';
 import simMatch2 from '../assets/figma/sim-match-2.png';
 import simMatch3 from '../assets/figma/sim-match-3.png';
@@ -18,11 +27,7 @@ export type NavSectionId =
   | 'similarity'
   | 'information'
   | 'mockup'
-  | 'designs'
-  | 'history'
-  | 'favorites'
-  | 'help'
-  | 'feedback'
+  | 'studio'
   | 'settings';
 
 export const SECTION_PATHS: Record<NavSectionId, string> = {
@@ -31,11 +36,7 @@ export const SECTION_PATHS: Record<NavSectionId, string> = {
   similarity: '/similarity',
   information: '/information',
   mockup: '/mockup',
-  designs: '/designs',
-  history: '/history',
-  favorites: '/favorites',
-  help: '/help',
-  feedback: '/feedback',
+  studio: '/studio',
   settings: '/settings',
 };
 
@@ -58,6 +59,16 @@ export interface SimilarityMatchItem {
   origin: string;
   similarityPercent: number;
   image: string;
+}
+
+export interface MotifCollectionItem {
+  id: string;
+  title: string;
+  origin: string;
+  category: string;
+  dateLabel: string;
+  image: string;
+  defaultFavorite: boolean;
 }
 
 export const RECENT_PROJECTS: RecentProjectItem[] = [
@@ -154,4 +165,79 @@ export const SIMILARITY_SAMPLE_MATCHES: SimilarityMatchItem[] = [
   },
 ];
 
-export { sketchSample };
+export const MOTIF_COLLECTION_ITEMS: MotifCollectionItem[] = [
+  {
+    id: 'sakar-arum',
+    title: 'Motif Sakar Arum',
+    origin: 'Yogyakarta',
+    category: 'Flora',
+    dateLabel: '10 Desember 2026',
+    image: motifSakarArum,
+    defaultFavorite: true,
+  },
+  {
+    id: 'kawung',
+    title: 'Motif Kawung',
+    origin: 'Yogyakarta',
+    category: 'Geometris',
+    dateLabel: '2 Desember 2026',
+    image: motifKawung,
+    defaultFavorite: true,
+  },
+  {
+    id: 'parang',
+    title: 'Motif  Parang',
+    origin: 'Yogyakarta',
+    category: 'Parang',
+    dateLabel: '20 Oktober 2026',
+    image: motifParang,
+    defaultFavorite: false,
+  },
+  {
+    id: 'solo',
+    title: 'Motif Solo',
+    origin: 'Solo',
+    category: 'Flora',
+    dateLabel: '5 Oktober 2026',
+    image: motifSolo,
+    defaultFavorite: false,
+  },
+  {
+    id: 'mega-mendung',
+    title: 'Motif Mega Mendung',
+    origin: 'Cirebon',
+    category: 'Awan',
+    dateLabel: '8 Agustus 2026',
+    image: motifMegaMendung,
+    defaultFavorite: true,
+  },
+  {
+    id: 'truntum',
+    title: 'Motif Truntum',
+    origin: 'Surakarta',
+    category: 'Geometris',
+    dateLabel: '13 Agustus 2026',
+    image: motifTruntum,
+    defaultFavorite: true,
+  },
+  {
+    id: 'buketan',
+    title: 'Motif Buketan',
+    origin: 'Pekalongan',
+    category: 'Flora',
+    dateLabel: '13 Juli 2026',
+    image: motifBuketan,
+    defaultFavorite: true,
+  },
+  {
+    id: 'sakar-jagad',
+    title: 'Motif Sakar Jagad',
+    origin: 'surakarta',
+    category: 'Geometris',
+    dateLabel: '5 Juli 2026',
+    image: motifSakarJagad,
+    defaultFavorite: false,
+  },
+];
+
+export { mockupShirt3d, sketchSample };

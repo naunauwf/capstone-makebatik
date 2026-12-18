@@ -145,7 +145,7 @@ export function DashboardPage() {
             <button
               type="button"
               className="section-link-btn section-link-btn--sm"
-              onClick={() => void navigate(SECTION_PATHS.designs)}
+              onClick={() => void navigate(SECTION_PATHS.studio)}
             >
               <span>Lihat Semua</span>
               <ArrowRightIcon className="icon-14" />

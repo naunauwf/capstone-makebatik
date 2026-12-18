@@ -8,12 +8,8 @@ import {
   BellIcon,
   BookOpenIcon,
   ChartLineIcon,
-  ChatBubbleIcon,
   CloseIcon,
   CubeIcon,
-  HeartIcon,
-  HelpCircleIcon,
-  HistoryIcon,
   HomeIcon,
   SearchIcon,
   SettingsIcon,
@@ -34,16 +30,12 @@ const PRIMARY_NAV: NavItemConfig[] = [
   { id: 'mockup', label: '3D Batik Mockup', icon: (p) => <CubeIcon {...p} /> },
 ];
 
-const SECONDARY_NAV: NavItemConfig[] = [
-  { id: 'designs', label: 'My Designs', icon: (p) => <ChartLineIcon {...p} /> },
-  { id: 'history', label: 'History', icon: (p) => <HistoryIcon {...p} /> },
-  { id: 'favorites', label: 'Favorites', icon: (p) => <HeartIcon {...p} /> },
+const COLLECTION_NAV: NavItemConfig[] = [
+  { id: 'studio', label: 'My Studio', icon: (p) => <ChartLineIcon {...p} /> },
 ];
 
-const FOOTER_NAV: NavItemConfig[] = [
-  { id: 'help', label: 'Help Center', icon: (p) => <HelpCircleIcon {...p} /> },
-  { id: 'feedback', label: 'Feedback', icon: (p) => <ChatBubbleIcon {...p} /> },
-  { id: 'settings', label: 'Settings', icon: (p) => <SettingsIcon {...p} /> },
+const ACCOUNT_NAV: NavItemConfig[] = [
+  { id: 'settings', label: 'Account & Settings', icon: (p) => <SettingsIcon {...p} /> },
 ];
 
 const PAGE_HEADERS: Record<
@@ -52,7 +44,7 @@ const PAGE_HEADERS: Record<
 > = {
   [SECTION_PATHS.dashboard]: {
     title: 'Halo, Jamal!',
-    subtitle: 'Lanjutkan eksplorasi dan kebangkan kreativitas baktikmu dengan teknologi AI',
+    subtitle: 'Lorem ipsum dolor sit amet',
     ornament: false,
   },
   [SECTION_PATHS.generator]: {
@@ -70,13 +62,21 @@ const PAGE_HEADERS: Record<
     subtitle: 'Jelajahi koleksi motif batik indonesia beserta sejarah, makna, dan aturannya.',
     ornament: true,
   },
-  [SECTION_PATHS.mockup]: { title: '3D Batik Mockup', subtitle: '', ornament: true },
-  [SECTION_PATHS.designs]: { title: 'My Designs', subtitle: '', ornament: true },
-  [SECTION_PATHS.history]: { title: 'History', subtitle: '', ornament: true },
-  [SECTION_PATHS.favorites]: { title: 'Favorites', subtitle: '', ornament: true },
-  [SECTION_PATHS.help]: { title: 'Help Center', subtitle: '', ornament: true },
-  [SECTION_PATHS.feedback]: { title: 'Feedback', subtitle: '', ornament: true },
-  [SECTION_PATHS.settings]: { title: 'Settings', subtitle: '', ornament: true },
+  [SECTION_PATHS.mockup]: {
+    title: '3D Batik Mockup',
+    subtitle: 'Lihat hasil batikmu dalam bentuk 3D pada berbagai produkrealistik.',
+    ornament: true,
+  },
+  [SECTION_PATHS.studio]: {
+    title: 'My Studio',
+    subtitle: 'Jelajahi desain motif, riwayat, dan favoritmu dalam satu tempat.',
+    ornament: true,
+  },
+  [SECTION_PATHS.settings]: {
+    title: 'Account & Settings',
+    subtitle: 'Kelola Informasi dan pengaturan akunmu.',
+    ornament: true,
+  },
 };
 
 export function AppShell() {
@@ -139,11 +139,14 @@ export function AppShell() {
         </div>
 
         <nav className="sidebar-nav">
+          <div className="sidebar-section-label">MENU UTAMA</div>
           <div className="sidebar-group">{renderNavGroup(PRIMARY_NAV)}</div>
           <div className="sidebar-divider" role="separator" />
-          <div className="sidebar-group">{renderNavGroup(SECONDARY_NAV)}</div>
+          <div className="sidebar-section-label">KOLEKSI</div>
+          <div className="sidebar-group">{renderNavGroup(COLLECTION_NAV)}</div>
           <div className="sidebar-divider" role="separator" />
-          <div className="sidebar-group">{renderNavGroup(FOOTER_NAV)}</div>
+          <div className="sidebar-section-label">AKUN</div>
+          <div className="sidebar-group">{renderNavGroup(ACCOUNT_NAV)}</div>
         </nav>
 
         <img
@@ -192,7 +195,7 @@ export function AppShell() {
               type="button"
               className="avatar-circle-btn"
               aria-label="Profil Jamal"
-              onClick={() => void navigate(SECTION_PATHS.dashboard)}
+              onClick={() => void navigate(SECTION_PATHS.settings)}
             >
               J
             </button>
