@@ -7,7 +7,7 @@ Aplikasi web frontend untuk pembuatan/generate motif batik, dan pemeriksaan (sim
 ```text
 .
 ├── apps/
-│   └── web/                  # @batik-ai/web - Frontend React + TypeScript + Vite
+│   └── web/                  # @batik-ai/frontend - Frontend React + TypeScript + Vite
 │       ├── public/
 │       └── src/
 │           ├── assets/figma/ # Aset visual desain
