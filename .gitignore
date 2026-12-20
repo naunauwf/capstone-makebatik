@@ -46,3 +46,6 @@ test.sh
 
 # docs
 *.pdf
+
+# netlify
+netlify.toml
