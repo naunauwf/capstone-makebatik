@@ -80,8 +80,8 @@ textarea {
 }
 
 .yeseva-initial {
-  font-family: 'Yeseva One', var(--font-display);
-  font-weight: 400;
+  font-family: var(--font-sans);
+  font-weight: 600;
 }
 
 /* App Shell & Sidebar */

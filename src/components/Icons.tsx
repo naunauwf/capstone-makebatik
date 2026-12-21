@@ -443,3 +443,146 @@ export function CameraIcon(props: IconProps) {
     </svg>
   );
 }
+
+export function UsersGroupIcon(props: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" {...props}>
+      <path d="M8.5 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm7 0a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5ZM2.5 18.2c0-2.7 2.7-4.7 6-4.7s6 2 6 4.7V19h-12v-.8Zm13.2-4.6c3 0 5.8 1.7 5.8 4.2v1.2h-4.7v-.9c0-1.7-.7-3.2-1.8-4.3.2-.1.5-.2.7-.2Z" />
+    </svg>
+  );
+}
+
+export function UsersOutlineIcon(props: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...props}>
+      <circle cx="12" cy="9" r="3" />
+      <path d="M7.5 18a4.5 4.5 0 0 1 9 0" />
+      <path d="M5.5 7.5a2.5 2.5 0 0 0 0 4.5M18.5 7.5a2.5 2.5 0 0 1 0 4.5" />
+      <path d="M4 17.5a3.5 3.5 0 0 1 2.2-3.2M20 17.5a3.5 3.5 0 0 0-2.2-3.2" />
+    </svg>
+  );
+}
+
+export function FlowerOutlineIcon(props: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...props}>
+      <circle cx="12" cy="12" r="2.2" />
+      <path d="M12 9.8C10.5 6.8 10 4 12 4s1.5 2.8 0 5.8Z" />
+      <path d="M12 14.2C10.5 17.2 10 20 12 20s1.5-2.8 0-5.8Z" />
+      <path d="M9.8 12C6.8 10.5 4 10 4 12s2.8 1.5 5.8 0Z" />
+      <path d="M14.2 12C17.2 10.5 20 10 20 12s-2.8 1.5-5.8 0Z" />
+      <path d="M10.4 10.4C7.5 9.2 5.4 7 6.8 5.6s3.6.7 4.8 3.6Z" />
+      <path d="M13.6 13.6c2.9 1.2 5 3.4 3.6 4.8s-3.6-.7-4.8-3.6Z" />
+      <path d="M13.6 10.4c1.2-2.9 3.4-5 4.8-3.6s-.7 3.6-3.6 4.8Z" />
+      <path d="M10.4 13.6C9.2 16.5 7 18.6 5.6 17.2s.7-3.6 3.6-4.8Z" />
+    </svg>
+  );
+}
+
+export function SparkleFourIcon(props: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinejoin="round" aria-hidden="true" {...props}>
+      <path d="M12 3.5c.8 4.4 4.1 7.7 8.5 8.5-4.4.8-7.7 4.1-8.5 8.5-.8-4.4-4.1-7.7-8.5-8.5 4.4-.8 7.7-4.1 8.5-8.5Z" />
+    </svg>
+  );
+}
+
+export function InfinityIcon(props: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...props}>
+      <path d="M7.5 15.5a3.5 3.5 0 1 1 0-7c2.4 0 3.7 2.4 4.5 3.5.8 1.1 2.1 3.5 4.5 3.5a3.5 3.5 0 1 0 0-7c-2.4 0-3.7 2.4-4.5 3.5-.8 1.1-2.1 3.5-4.5 3.5Z" />
+    </svg>
+  );
+}
+
+export function BellOutlineIcon(props: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...props}>
+      <path d="M18 8.5a6 6 0 1 0-12 0c0 6-2.5 7.5-2.5 7.5h17S18 14.5 18 8.5Z" />
+      <path d="M10.2 19a2 2 0 0 0 3.6 0" />
+    </svg>
+  );
+}
+
+export function LogoutDoorIcon(props: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...props}>
+      <path d="M10 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h4" />
+      <path d="M14 16l4-4-4-4" />
+      <path d="M9 12h9" />
+    </svg>
+  );
+}
+
+export function EllipsisHorizontalIcon(props: IconProps) {
+  return (
+    <svg viewBox="0 0 20 12" fill="currentColor" aria-hidden="true" {...props}>
+      <circle cx="4" cy="6" r="1.8" />
+      <circle cx="10" cy="6" r="1.8" />
+      <circle cx="16" cy="6" r="1.8" />
+    </svg>
+  );
+}
+
+export function EyeOutlineIcon(props: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...props}>
+      <path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z" />
+      <circle cx="12" cy="12" r="3" />
+    </svg>
+  );
+}
+
+export function BanIcon(props: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...props}>
+      <circle cx="12" cy="12" r="9" />
+      <path d="m5.8 5.8 12.4 12.4" />
+    </svg>
+  );
+}
+
+export function PencilLineIcon(props: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...props}>
+      <path d="M4 20h4.2L19.4 8.8a1.8 1.8 0 0 0 0-2.6l-1.6-1.6a1.8 1.8 0 0 0-2.6 0L4 15.8V20Z" />
+      <path d="m13.5 6.3 4.2 4.2" />
+    </svg>
+  );
+}
+
+export function TrashIcon(props: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...props}>
+      <path d="M4 7h16" />
+      <path d="M9.5 7V4.5a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1V7" />
+      <path d="M6.5 7l1 12.5a1.5 1.5 0 0 0 1.5 1.4h6a1.5 1.5 0 0 0 1.5-1.4L17.5 7" />
+      <path d="M10 11.2v5.5M14 11.2v5.5" />
+    </svg>
+  );
+}
+
+export function PlusIcon(props: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" aria-hidden="true" {...props}>
+      <path d="M12 5v14M5 12h14" />
+    </svg>
+  );
+}
+
+export function CheckIcon(props: IconProps) {
+  return (
+    <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...props}>
+      <path d="m4.5 10.5 3.6 3.6 7.4-7.8" />
+    </svg>
+  );
+}
+
+export function CheckCircleOutlineIcon(props: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...props}>
+      <circle cx="12" cy="12" r="9" />
+      <path d="m8.2 12.2 2.5 2.6 5.1-5.4" />
+    </svg>
+  );
+}

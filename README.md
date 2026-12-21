@@ -1,38 +1,47 @@
 # MakeBatik AI - Frontend
 
-Aplikasi web frontend untuk pembuatan/generate motif batik, dan pemeriksaan (similarity) kemiripan desain motif batik.
+Aplikasi web frontend untuk pembuatan/generate motif batik, pemeriksaan kemiripan (similarity) desain motif batik, serta panel admin untuk pengelolaan pengguna dan database motif.
 
 ## Struktur Repository
 
 ```text
 .
-├── apps/
-│   └── web/                  # @batik-ai/frontend - Frontend React + TypeScript + Vite
-│       ├── public/
-│       └── src/
-│           ├── assets/figma/ # Aset visual desain
-│           ├── components/   # Komponen ikon & UI
-│           ├── data/         # Data katalog dan referensi tampilan
-│           ├── layouts/      # Kerangka navigasi sidebar & header
-│           ├── pages/        # Halaman aplikasi (Dashboard, Generator, Similarity, Information)
-│           └── styles/       # Design tokens & global CSS
-├── package.json              # Root scripts
-├── tsconfig.base.json        # Konfigurasi strict TypeScript
-└── bun.lock                  # Lockfile Bun
+├── public/
+├── src/
+│   ├── assets/figma/   # Aset visual desain
+│   ├── components/     # Komponen ikon & UI
+│   ├── data/           # Data katalog user & admin
+│   ├── layouts/        # Kerangka navigasi user & admin shell
+│   ├── pages/          # Halaman user & admin (pages/admin/)
+│   ├── styles/         # Design tokens, global CSS, & admin CSS
+│   ├── App.tsx
+│   └── main.tsx
+├── index.html
+├── vite.config.ts
+├── tsconfig.json
+├── tsconfig.base.json
+├── tsconfig.app.json
+├── tsconfig.node.json
+├── .oxlintrc.json
+├── package.json
+└── bun.lock
 ```
 
 ## Tech Stack
 
 - **React 19** + **TypeScript** + **Vite**
-- **React Router** (`react-router-dom`) untuk routing client-side (`/`, `/generator`, `/similarity`, `/information`)
+- **React Router** (`react-router-dom`) untuk routing client-side:
+  - User: `/`, `/generator`, `/similarity`, `/information`, `/mockup`, `/studio`, `/settings`
+  - Admin: `/admin`, `/admin/users`, `/admin/motifs`
 - **oxlint** untuk linting TypeScript & React
+- **Poppins** (`@fontsource/poppins`) sebagai font utama di seluruh halaman
 
 ## Prasyarat & Instalasi
 
 - **Bun** `>= 1.4`
 - **Node.js** `>= 20.19` atau `>= 22.12` (dipersyaratkan oleh Vite)
 
-Install dependency dari root repository:
+Install dependency:
 
 ```bash
 bun install

@@ -1,7 +1,12 @@
 import { Navigate, Route, Routes } from 'react-router-dom';
+import { ADMIN_PATHS } from './data/adminData';
 import { SECTION_PATHS } from './data/batikCatalog';
+import { AdminShell } from './layouts/AdminShell';
 import { AppShell } from './layouts/AppShell';
 import { AccountSettingsPage } from './pages/AccountSettingsPage';
+import { AdminDashboardPage } from './pages/admin/AdminDashboardPage';
+import { AdminMotifsPage } from './pages/admin/AdminMotifsPage';
+import { AdminUsersPage } from './pages/admin/AdminUsersPage';
 import { DashboardPage } from './pages/DashboardPage';
 import { GeneratorPage } from './pages/GeneratorPage';
 import { Mockup3DPage } from './pages/Mockup3DPage';
@@ -12,6 +17,11 @@ import { SimilarityPage } from './pages/SimilarityPage';
 export default function App() {
   return (
     <Routes>
+      <Route element={<AdminShell />}>
+        <Route path={ADMIN_PATHS.dashboard} element={<AdminDashboardPage />} />
+        <Route path={ADMIN_PATHS.users} element={<AdminUsersPage />} />
+        <Route path={ADMIN_PATHS.motifs} element={<AdminMotifsPage />} />
+      </Route>
       <Route element={<AppShell />}>
         <Route path={SECTION_PATHS.dashboard} element={<DashboardPage />} />
         <Route path={SECTION_PATHS.generator} element={<GeneratorPage />} />

@@ -4,10 +4,6 @@
   "workspaces": {
     "": {
       "name": "@batik-ai/monorepo",
-    },
-    "apps/web": {
-      "name": "@batik-ai/web",
-      "version": "0.1.0",
       "dependencies": {
         "@fontsource/poppins": "^5.3.1",
         "react": "^19.3.1",
@@ -26,8 +22,6 @@
     },
   },
   "packages": {
-    "@batik-ai/web": ["@batik-ai/web@workspace:apps/web"],
-
     "@fontsource/poppins": ["@fontsource/poppins@5.3.1", "", {}, "sha512-sH7ktN6Hs8VatX6SgvQCVDXk3HonZZNMPhjJT3PaY/4qhzDWKDcqydQG/550sqbjiSLrEqHTsr0EnAT+zcgq/A=="],
 
     "@oxc-project/types": ["@oxc-project/types@0.161.0", "", {}, "sha512-9vJdwWhmlmA/bqykS4fdREI7aDvCjoYucXAB8ARsIZWFLx/1NeNXhTPgQab6ZuDp99exJXBlY1mY/oJf7rXYqg=="],
