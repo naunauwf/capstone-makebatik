@@ -1,5 +1,5 @@
 import { useNavigate } from 'react-router-dom';
-import heroWayang from '../assets/figma/hero-wayang.png';
+import heroWayang from '../assets/figma/hero-wayang.webp';
 import { RECENT_PROJECTS, SECTION_PATHS } from '../data/batikCatalog';
 import {
   ArrowRightIcon,

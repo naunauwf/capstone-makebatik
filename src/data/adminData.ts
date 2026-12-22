@@ -1,15 +1,15 @@
-import motifBuketan from '../assets/figma/motif-buketan.png';
-import motifBungaSari from '../assets/figma/motif-bunga-sari.png';
-import motifKawung from '../assets/figma/motif-kawung.png';
-import motifKawungVariasi from '../assets/figma/motif-kawung-variasi.png';
-import motifLarasSekar from '../assets/figma/motif-laras-sekar.png';
-import motifMegaMendung from '../assets/figma/motif-mega-mendung.png';
-import motifParang from '../assets/figma/motif-parang.png';
-import motifParangModern from '../assets/figma/motif-parang-modern.png';
-import motifSakarArum from '../assets/figma/motif-sakar-arum.png';
-import motifSakarJagad from '../assets/figma/motif-sakar-jagad.png';
-import motifSolo from '../assets/figma/motif-solo.png';
-import motifTruntum from '../assets/figma/motif-truntum.png';
+import motifBuketan from '../assets/figma/motif-buketan.webp';
+import motifBungaSari from '../assets/figma/motif-bunga-sari.webp';
+import motifKawung from '../assets/figma/motif-kawung.webp';
+import motifKawungVariasi from '../assets/figma/motif-kawung-variasi.webp';
+import motifLarasSekar from '../assets/figma/motif-laras-sekar.webp';
+import motifMegaMendung from '../assets/figma/motif-mega-mendung.webp';
+import motifParang from '../assets/figma/motif-parang.webp';
+import motifParangModern from '../assets/figma/motif-parang-modern.webp';
+import motifSakarArum from '../assets/figma/motif-sakar-arum.webp';
+import motifSakarJagad from '../assets/figma/motif-sakar-jagad.webp';
+import motifSolo from '../assets/figma/motif-solo.webp';
+import motifTruntum from '../assets/figma/motif-truntum.webp';
 
 export type AdminSectionId = 'dashboard' | 'users' | 'motifs';
 

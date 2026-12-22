@@ -1,8 +1,8 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom';
-import headerOrnament from '../assets/figma/header-ornament.png';
-import logoMakeBatik from '../assets/figma/logo-make-batik-light.png';
-import sidebarOrnament from '../assets/figma/sidebar-ornament.png';
+import headerOrnament from '../assets/figma/header-ornament.webp';
+import logoMakeBatik from '../assets/figma/logo-make-batik-light.webp';
+import sidebarOrnament from '../assets/figma/sidebar-ornament.webp';
 import {
   ADMIN_NOTIFICATIONS,
   ADMIN_PATHS,

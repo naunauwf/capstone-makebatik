@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from 'react';
-import settingsLockBatik from '../assets/figma/settings-lock-batik.png';
+import settingsLockBatik from '../assets/figma/settings-lock-batik.webp';
 import {
   CheckCircleOutlineIcon,
   EyeOffOutlineIcon,

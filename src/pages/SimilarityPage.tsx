@@ -1,6 +1,6 @@
 import { useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import simFollowupOrnament from '../assets/figma/sim-followup-ornament.png';
+import simFollowupOrnament from '../assets/figma/sim-followup-ornament.webp';
 import {
   SECTION_PATHS,
   SIMILARITY_DEFAULT_PREVIEW,

@@ -1,5 +1,5 @@
 import { useRef, useState, type DragEvent, type FormEvent } from 'react';
-import tipsOrnament from '../assets/figma/tips-ornament.png';
+import tipsOrnament from '../assets/figma/tips-ornament.webp';
 import {
   GENERATOR_COMPLEXITIES,
   GENERATOR_PALETTE,

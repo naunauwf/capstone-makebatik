@@ -1,9 +1,9 @@
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import landingAboutOrnament from '../assets/figma/landing-about-ornament.png';
-import landingHeroGaruda from '../assets/figma/landing-hero-garuda.png';
-import landingWaveFooter from '../assets/figma/landing-wave-footer.png';
-import logoMakeBatikNavy from '../assets/figma/logo-make-batik-navy.png';
+import landingAboutOrnament from '../assets/figma/landing-about-ornament.webp';
+import landingHeroGaruda from '../assets/figma/landing-hero-garuda.webp';
+import landingWaveFooter from '../assets/figma/landing-wave-footer.webp';
+import logoMakeBatikNavy from '../assets/figma/logo-make-batik-navy.webp';
 import { CubeOutlineIcon, LayersIcon, SearchIcon } from '../components/Icons';
 import { PUBLIC_PATHS, SECTION_PATHS } from '../data/batikCatalog';
 

@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import adminUsersWaves from '../../assets/figma/admin-users-waves.png';
+import adminUsersWaves from '../../assets/figma/admin-users-waves.webp';
 import {
   INITIAL_ADMIN_USERS,
   type AdminUserItem,

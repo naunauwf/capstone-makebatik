@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
-import adminHeroWaves from '../../assets/figma/admin-hero-waves.png';
+import adminHeroWaves from '../../assets/figma/admin-hero-waves.webp';
 import {
   ADMIN_KPI_STATS,
   ADMIN_PATHS,

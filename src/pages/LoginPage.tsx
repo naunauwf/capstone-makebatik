@@ -1,8 +1,8 @@
 import { useState, type FormEvent } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import authCornerOrnament from '../assets/figma/auth-corner-ornament.png';
-import authLoginBg from '../assets/figma/auth-login-bg.png';
-import logoMakeBatikNavy from '../assets/figma/logo-make-batik-navy.png';
+import authCornerOrnament from '../assets/figma/auth-corner-ornament.webp';
+import authLoginBg from '../assets/figma/auth-login-bg.webp';
+import logoMakeBatikNavy from '../assets/figma/logo-make-batik-navy.webp';
 import {
   EyeOffOutlineIcon,
   EyeOutlineIcon,
