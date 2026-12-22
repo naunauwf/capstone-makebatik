@@ -3,14 +3,15 @@ import heroWayang from '../assets/figma/hero-wayang.png';
 import { RECENT_PROJECTS, SECTION_PATHS } from '../data/batikCatalog';
 import {
   ArrowRightIcon,
-  BookSolidIcon,
   ChevronDownIcon,
   CubeSolidIcon,
   EllipsisVerticalIcon,
   FlowerBadgeIcon,
+  HeartIcon,
   ImageBoxIcon,
   InfoCircleIcon,
   SearchIcon,
+  ShirtOutlineIcon,
   WandSolidIcon,
 } from '../components/Icons';
 
@@ -27,17 +28,9 @@ export function DashboardPage() {
             Bersama <span className="hero-heading-accent">Teknologi AI</span>
           </h2>
           <p className="hero-description">
-            Kembangkan motif, cek kemiripan, pelajari makna, {'\n'}
+            Kembangkan motif, cek kemiripan, {'\n'}
             serta visualisasikan produk batik dalam 3D.
           </p>
-          <button
-            type="button"
-            className="hero-cta-btn"
-            onClick={() => void navigate(SECTION_PATHS.generator)}
-          >
-            <span>Buat Motik Sekarang</span>
-            <ArrowRightIcon className="icon-20" />
-          </button>
         </div>
 
         <img
@@ -59,14 +52,6 @@ export function DashboardPage() {
           <h2 id="quick-access-title" className="section-title">
             Akses Cepat
           </h2>
-          <button
-            type="button"
-            className="section-link-btn"
-            onClick={() => void navigate(SECTION_PATHS.generator)}
-          >
-            <span>Lihat Semua Fitur </span>
-            <ArrowRightIcon className="icon-16" />
-          </button>
         </div>
 
         <div className="quick-access-grid">
@@ -81,7 +66,7 @@ export function DashboardPage() {
             <span className="quick-card-text">
               <strong className="quick-card-title">AI Motif{'\n'}Generator</strong>
               <span className="quick-card-desc">
-                Kembangkan motif batik {'\n'}dari seketsa atau ide.
+                Kembangkan motif batik {'\n'}dari sketsa atau ide.
               </span>
             </span>
           </button>
@@ -105,15 +90,17 @@ export function DashboardPage() {
           <button
             type="button"
             className="quick-card"
-            onClick={() => void navigate(SECTION_PATHS.information)}
+            onClick={() => void navigate(SECTION_PATHS.mockup)}
           >
             <span className="quick-icon-circle">
-              <BookSolidIcon className="icon-40" />
+              <ShirtOutlineIcon className="icon-40" />
             </span>
             <span className="quick-card-text">
-              <strong className="quick-card-title">Motif{'\n'}Information</strong>
+              <strong className="quick-card-title">
+                3D Batik {'\n'}Mockup
+              </strong>
               <span className="quick-card-desc">
-                Pelajari sejarah, makna,{'\n'}dan filosofi motif.
+                Visualisasi motif {'\n'}pada model 3D.
               </span>
             </span>
           </button>
@@ -121,17 +108,15 @@ export function DashboardPage() {
           <button
             type="button"
             className="quick-card"
-            onClick={() => void navigate(SECTION_PATHS.mockup)}
+            onClick={() => void navigate(SECTION_PATHS.studio)}
           >
             <span className="quick-icon-circle">
-              <CubeSolidIcon className="icon-42" />
+              <HeartIcon className="icon-40" />
             </span>
             <span className="quick-card-text">
-              <strong className="quick-card-title">
-                <span className="yeseva-initial">3</span>D Batik {'\n'}Mockup
-              </strong>
+              <strong className="quick-card-title">Desain{'\n'}Favorit</strong>
               <span className="quick-card-desc">
-                Visualisasi motif {'\n'}pada model 3D.
+                Melihat koleksi desain{'\n'}favorit.
               </span>
             </span>
           </button>

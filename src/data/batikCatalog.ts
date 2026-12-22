@@ -25,19 +25,27 @@ export type NavSectionId =
   | 'dashboard'
   | 'generator'
   | 'similarity'
-  | 'information'
   | 'mockup'
   | 'studio'
-  | 'settings';
+  | 'account'
+  | 'settings'
+  | 'help';
+
+export const PUBLIC_PATHS = {
+  landing: '/',
+  login: '/login',
+  register: '/register',
+} as const;
 
 export const SECTION_PATHS: Record<NavSectionId, string> = {
-  dashboard: '/',
+  dashboard: '/dashboard',
   generator: '/generator',
   similarity: '/similarity',
-  information: '/information',
   mockup: '/mockup',
   studio: '/studio',
+  account: '/account',
   settings: '/settings',
+  help: '/help',
 };
 
 export interface RecentProjectItem {

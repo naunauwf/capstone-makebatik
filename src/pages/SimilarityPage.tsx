@@ -227,7 +227,7 @@ export function SimilarityPage() {
               <button
                 type="button"
                 className="match-detail-btn"
-                onClick={() => void navigate(SECTION_PATHS.information)}
+                onClick={() => void navigate(SECTION_PATHS.studio)}
               >
                 <span>Lihat Detail</span>
                 <ArrowRightIcon className="icon-16" />
@@ -244,15 +244,15 @@ export function SimilarityPage() {
             <h3 className="tips-title">Saran Tindak Lanjut</h3>
             <p className="tips-desc">
               Pelajari makna dan asal-usul motif serupa untuk {'\n'}
-              memastikan keaslian dan  kesesuaian penggunannya.
+              memastikan keaslian dan kesesuaian penggunaannya.
             </p>
           </div>
           <button
             type="button"
             className="followup-cta-btn"
-            onClick={() => void navigate(SECTION_PATHS.information)}
+            onClick={() => void navigate(SECTION_PATHS.studio)}
           >
-            <span>Lihat Referensi Model</span>
+            <span>Lihat di My Studio</span>
             <ArrowRightIcon className="icon-16" />
           </button>
           <img

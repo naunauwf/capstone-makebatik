@@ -31,7 +31,8 @@ Aplikasi web frontend untuk pembuatan/generate motif batik, pemeriksaan kemiripa
 
 - **React 19** + **TypeScript** + **Vite**
 - **React Router** (`react-router-dom`) untuk routing client-side:
-  - User: `/`, `/generator`, `/similarity`, `/information`, `/mockup`, `/studio`, `/settings`
+  - Publik: `/` (Landing), `/login`, `/register`
+  - User: `/dashboard`, `/generator`, `/similarity`, `/mockup`, `/studio`, `/account`, `/settings` (Ubah Kata Sandi), `/help` (Help Center)
   - Admin: `/admin`, `/admin/users`, `/admin/motifs`
 - **oxlint** untuk linting TypeScript & React
 - **Poppins** (`@fontsource/poppins`) sebagai font utama di seluruh halaman

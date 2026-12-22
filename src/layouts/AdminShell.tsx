@@ -8,7 +8,7 @@ import {
   ADMIN_PATHS,
   type AdminSectionId,
 } from '../data/adminData';
-import { SECTION_PATHS } from '../data/batikCatalog';
+import { PUBLIC_PATHS } from '../data/batikCatalog';
 import {
   BellOutlineIcon,
   ChartLineIcon,
@@ -58,7 +58,7 @@ const ADMIN_PAGE_HEADERS: Record<
 export function AdminShell() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [notifOpen, setNotifOpen] = useState(false);
-  const [profileOpen, setProfileOpen] = useState(false);
+  const [profileLoginOpen, setProfileLoginOpen] = useState(false);
   const [logoutModalOpen, setLogoutModalOpen] = useState(false);
 
   const notifRef = useRef<HTMLDivElement>(null);
@@ -76,7 +76,7 @@ export function AdminShell() {
         setNotifOpen(false);
       }
       if (profileRef.current && !profileRef.current.contains(target)) {
-        setProfileOpen(false);
+        setProfileLoginOpen(false);
       }
     }
     document.addEventListener('mousedown', handleOutsideClick);
@@ -184,7 +184,7 @@ export function AdminShell() {
                 aria-expanded={notifOpen}
                 onClick={() => {
                   setNotifOpen((prev) => !prev);
-                  setProfileOpen(false);
+                  setProfileLoginOpen(false);
                 }}
               >
                 <BellOutlineIcon className="icon-26" />
@@ -230,11 +230,11 @@ export function AdminShell() {
               <button
                 type="button"
                 className="admin-profile-pill"
-                aria-expanded={profileOpen}
+                aria-expanded={profileLoginOpen}
                 onClick={() => {
-                  setProfileOpen((prev) => !prev);
+                  setProfileLoginOpen((prev) => !prev);
                   setNotifOpen(false);
-                }}
+                }}  
               >
                 <span className="admin-profile-avatar">
                   <UserIcon className="icon-18" />
@@ -243,7 +243,7 @@ export function AdminShell() {
                 <ChevronDownIcon className="icon-16" />
               </button>
 
-              {profileOpen ? (
+              {profileLoginOpen ? (
                 <div className="admin-profile-menu" role="menu">
                   <div className="admin-profile-menu-head">
                     <span className="admin-profile-avatar admin-profile-avatar--dark">
@@ -260,7 +260,7 @@ export function AdminShell() {
                     role="menuitem"
                     className="admin-profile-logout-item"
                     onClick={() => {
-                      setProfileOpen(false);
+                      setProfileLoginOpen(true);
                       setLogoutModalOpen(true);
                     }}
                   >
@@ -312,7 +312,7 @@ export function AdminShell() {
                 className="admin-btn admin-btn--primary"
                 onClick={() => {
                   setLogoutModalOpen(false);
-                  void navigate(SECTION_PATHS.dashboard);
+                  void navigate(PUBLIC_PATHS.login);
                 }}
               >
                 Keluar
