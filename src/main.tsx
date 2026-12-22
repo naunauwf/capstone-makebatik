@@ -8,6 +8,7 @@ import '@fontsource/poppins/700.css';
 import './styles/tokens.css';
 import './styles/global.css';
 import './styles/admin.css';
+import './styles/pages.css';
 import App from './App.tsx';
 
 createRoot(document.getElementById('root')!).render(
