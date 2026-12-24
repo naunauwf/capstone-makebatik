@@ -1,6 +1,6 @@
 # MakeBatik AI - Frontend
 
-Aplikasi web frontend untuk pembuatan/generate motif batik, pemeriksaan kemiripan (similarity) desain motif batik, serta panel admin untuk pengelolaan pengguna dan database motif.
+Frontend/Tampilan pada aplikasi web untuk pembuatan/generate motif batik, pemeriksaan kemiripan (similarity) desain motif batik, serta panel admin untuk pengelolaan pengguna dan database motif.
 
 ## Struktur Repository
 
