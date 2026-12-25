@@ -21,11 +21,11 @@ export function LoginPage() {
 
   function handleSubmit(event: FormEvent) {
     event.preventDefault();
-    if (!email.trim() || !password.trim()) {
-      setErrorMessage(
-        'Email atau kata sandi yang anda masukkan salah. Silakan coba lagi.',
-      );
-      return;
+      if (!email.trim() || !password.trim()) {
+        setErrorMessage(
+          'Email atau kata sandi yang anda masukkan salah. Silakan coba lagi.',
+        );
+        return;
     }
     setErrorMessage('');
     void navigate(SECTION_PATHS.dashboard);
