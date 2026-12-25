@@ -26,7 +26,7 @@ export function RegisterPage() {
   function handleSubmit(event: FormEvent) {
     event.preventDefault();
     if (!fullName.trim() || !email.trim()) {
-      setErrorMessage('Mohon lengkapi nama lengkap dan email aktif kamu.');
+      setErrorMessage('Mohon lengkapi nama lengkap dan email aktif anda.');
       return;
     }
     if (password.length < 8) {
