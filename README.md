@@ -13,6 +13,7 @@ Frontend/Tampilan pada aplikasi web untuk pembuatan/generate motif batik, pemeri
 │   ├── data/           # Data katalog user & admin
 │   ├── layouts/        # Kerangka navigasi user & admin shell
 │   ├── pages/          # Halaman user & admin (pages/admin/)
+│   ├── schemas/        # Schema validasi form (Zod)
 │   ├── styles/         # Design tokens, global CSS, & admin CSS
 │   ├── App.tsx
 │   └── main.tsx
@@ -35,6 +36,7 @@ Frontend/Tampilan pada aplikasi web untuk pembuatan/generate motif batik, pemeri
   - User: `/dashboard`, `/generator`, `/similarity`, `/mockup`, `/studio`, `/account`, `/settings` (Ubah Kata Sandi), `/help` (Help Center)
   - Admin: `/admin`, `/admin/users`, `/admin/motifs`
 - **oxlint** untuk linting TypeScript & React
+- **Zod** untuk validasi form berbasis schema (saat ini digunakan di `LoginPage` dan `RegisterPage`)
 - **Poppins** (`@fontsource/poppins`) sebagai font utama di seluruh halaman
 
 ## Prasyarat & Instalasi
