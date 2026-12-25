@@ -44,7 +44,7 @@ export const SECTION_PATHS: Record<NavSectionId, string> = {
   mockup: '/mockup',
   studio: '/studio',
   account: '/account',
-  settings: '',
+  settings: '/settings',
   help: '/help',
 };
 

@@ -177,7 +177,7 @@ export function LoginPage() {
             ) : null}
 
             <div className="auth-forgot-row">
-              <Link to={SECTION_PATHS.settings} className="auth-forgot-link">
+              <Link to={''} className="auth-forgot-link">
                 Lupa kata Sandi?
               </Link>
             </div>
