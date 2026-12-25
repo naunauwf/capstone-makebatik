@@ -11,24 +11,52 @@ import {
   ShieldExclamationIcon,
 } from '../components/Icons';
 import { PUBLIC_PATHS, SECTION_PATHS } from '../data/batikCatalog';
+import {
+  AUTH_LIMITS,
+  extractFieldErrors,
+  loginSchema,
+  type FieldErrors,
+  type LoginInput,
+} from '../schemas/auth';
+
+type LoginField = keyof LoginInput;
 
 export function LoginPage() {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [showPassword, setShowPassword] = useState(false);
-  const [errorMessage, setErrorMessage] = useState('');
+  const [fieldErrors, setFieldErrors] = useState<FieldErrors<LoginField>>({});
+  const [formError, setFormError] = useState('');
+  const [isSubmitting, setIsSubmitting] = useState(false);
   const navigate = useNavigate();
+
+  function clearFieldError(field: LoginField) {
+    if (fieldErrors[field]) {
+      setFieldErrors((prev) => ({ ...prev, [field]: undefined }));
+    }
+    if (formError) setFormError('');
+  }
 
   function handleSubmit(event: FormEvent) {
     event.preventDefault();
-      if (!email.trim() || !password.trim()) {
-        setErrorMessage(
-          'Email atau kata sandi yang anda masukkan salah. Silakan coba lagi.',
-        );
-        return;
+    if (isSubmitting) return;
+
+    const parsed = loginSchema.safeParse({ email, password });
+    if (!parsed.success) {
+      setFieldErrors(extractFieldErrors<LoginField>(parsed.error));
+      setFormError('');
+      return;
     }
-    setErrorMessage('');
+
+    setFieldErrors({});
+    setFormError('');
+    setIsSubmitting(true);
+
+    // TODO: Ganti dengan pemanggilan REST API auth login backend.
+    // Jika backend mengembalikan 401, tampilkan pesan umum:
+    // setFormError('Email atau kata sandi salah. Silakan coba lagi.');
     void navigate(SECTION_PATHS.dashboard);
+    setIsSubmitting(false);
   }
 
   return (
@@ -69,38 +97,55 @@ export function LoginPage() {
               <label htmlFor="login-email" className="auth-label">
                 Email
               </label>
-              <div className="auth-input-wrap">
+              <div
+                className={`auth-input-wrap ${fieldErrors.email ? 'auth-input-wrap--invalid' : ''}`}
+              >
                 <MailIcon className="auth-input-icon" />
                 <input
                   id="login-email"
                   type="email"
                   autoComplete="email"
+                  maxLength={AUTH_LIMITS.emailMax}
                   placeholder="Masukkan email kamu"
                   value={email}
+                  aria-invalid={Boolean(fieldErrors.email)}
+                  aria-describedby={fieldErrors.email ? 'login-email-error' : undefined}
                   onChange={(e) => {
                     setEmail(e.target.value);
-                    if (errorMessage) setErrorMessage('');
+                    clearFieldError('email');
                   }}
                   className="auth-input"
                 />
               </div>
+              {fieldErrors.email ? (
+                <p id="login-email-error" className="auth-field-error" role="alert">
+                  {fieldErrors.email}
+                </p>
+              ) : null}
             </div>
 
             <div className="auth-field">
               <label htmlFor="login-password" className="auth-label">
                 Kata Sandi
               </label>
-              <div className="auth-input-wrap">
+              <div
+                className={`auth-input-wrap ${fieldErrors.password ? 'auth-input-wrap--invalid' : ''}`}
+              >
                 <LockIcon className="auth-input-icon" />
                 <input
                   id="login-password"
                   type={showPassword ? 'text' : 'password'}
                   autoComplete="current-password"
+                  maxLength={AUTH_LIMITS.passwordMax}
                   placeholder="Masukkan kata sandi"
                   value={password}
+                  aria-invalid={Boolean(fieldErrors.password)}
+                  aria-describedby={
+                    fieldErrors.password ? 'login-password-error' : undefined
+                  }
                   onChange={(e) => {
                     setPassword(e.target.value);
-                    if (errorMessage) setErrorMessage('');
+                    clearFieldError('password');
                   }}
                   className="auth-input"
                 />
@@ -117,12 +162,17 @@ export function LoginPage() {
                   )}
                 </button>
               </div>
+              {fieldErrors.password ? (
+                <p id="login-password-error" className="auth-field-error" role="alert">
+                  {fieldErrors.password}
+                </p>
+              ) : null}
             </div>
 
-            {errorMessage ? (
+            {formError ? (
               <div className="auth-error-banner" role="alert">
                 <ShieldExclamationIcon className="icon-16" />
-                <span>{errorMessage}</span>
+                <span>{formError}</span>
               </div>
             ) : null}
 
@@ -132,8 +182,12 @@ export function LoginPage() {
               </Link>
             </div>
 
-            <button type="submit" className="auth-submit-btn">
-              Masuk
+            <button
+              type="submit"
+              className="auth-submit-btn"
+              disabled={isSubmitting}
+            >
+              {isSubmitting ? 'Memproses...' : 'Masuk'}
             </button>
           </form>
 
