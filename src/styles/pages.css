@@ -1,4 +1,4 @@
-/* Landing, Auth (Login/Register), Security Settings & Help Center (Poppins) */
+/* Landing, Auth (Login/Register), Security Settings & Help Center */
 
 /* ========== LANDING PAGE ========== */
 .landing-page {
@@ -510,7 +510,7 @@
 }
 
 .auth-forgot-link:hover {
-  text-decoration: underline;
+  text-decoration: none;
 }
 
 .auth-error-banner {
@@ -576,7 +576,7 @@
 .auth-footer-link {
   color: #b98a43;
   font-weight: 600;
-  text-decoration: underline;
+  text-decoration: none;
 }
 
 /* ========== SECURITY SETTINGS (PENGATURAN) ========== */
