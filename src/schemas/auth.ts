@@ -20,6 +20,9 @@ export const loginSchema = z.object({
   password: z
     .string()
     .min(1, 'Kata sandi wajib diisi.')
+    .refine((val) => val.trim().length > 0, {
+      message: 'Kata sandi tidak boleh hanya berisi spasi.',
+    })
     .max(
       AUTH_LIMITS.passwordMax,
       `Kata sandi maksimal ${AUTH_LIMITS.passwordMax} karakter.`,
