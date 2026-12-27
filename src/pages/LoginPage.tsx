@@ -89,7 +89,7 @@ export function LoginPage() {
 
           <h1 className="auth-title">Masuk ke Make Batik</h1>
           <p className="auth-subtitle">
-            Lanjutkan untuk membuat, mengeksplorasi, dan mengelola desain batikmu.
+            Gaskan untuk membuat, mengeksplorasi, dan mengelola desain batikmu.
           </p>
 
           <form className="auth-form" onSubmit={handleSubmit} noValidate>
