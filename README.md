@@ -37,7 +37,6 @@ Frontend/Tampilan pada aplikasi web untuk pembuatan/generate motif batik, pemeri
   - Admin: `/admin`, `/admin/users`, `/admin/motifs`
 - **oxlint** untuk linting TypeScript & React
 - **Zod** untuk validasi form berbasis schema (saat ini digunakan di `LoginPage` dan `RegisterPage`)
-- **Poppins** (`@fontsource/poppins`) sebagai font utama di seluruh halaman
 
 ## Prasyarat & Instalasi
 
