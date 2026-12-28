@@ -60,7 +60,7 @@ export function LoginPage() {
   }
 
   return (
-    <div className="auth-page">
+    <div className="auth-page">``
       <img
         src={authLoginBg}
         alt=""
@@ -89,7 +89,7 @@ export function LoginPage() {
 
           <h1 className="auth-title">Masuk ke Make Batik</h1>
           <p className="auth-subtitle">
-            Gaskan untuk membuat, mengeksplorasi, dan mengelola desain batikmu.
+            Platform untuk membuat, mengeksplorasi, dan mengelola desain batikmu.
           </p>
 
           <form className="auth-form" onSubmit={handleSubmit} noValidate>
