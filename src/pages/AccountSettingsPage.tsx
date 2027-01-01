@@ -118,7 +118,7 @@ export function AccountSettingsPage() {
               <div className="account-field">
                 <label htmlFor="account-fullname" className="account-label">
                   <UserIcon className="icon-20" />
-                  <span>Username</span>
+                  <span>Fullname</span>
                 </label>
                 <input
                   id="account-fullname"

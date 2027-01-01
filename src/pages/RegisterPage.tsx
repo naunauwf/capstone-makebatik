@@ -96,7 +96,7 @@ export function RegisterPage() {
           <form className="auth-form auth-form--compact" onSubmit={handleSubmit} noValidate>
             <div className="auth-field">
               <label htmlFor="register-name" className="auth-label">
-                Username
+                Fullname
               </label>
               <div
                 className={`auth-input-wrap ${fieldErrors.fullName ? 'auth-input-wrap--invalid' : ''}`}
@@ -107,7 +107,7 @@ export function RegisterPage() {
                   type="text"
                   autoComplete="name"
                   maxLength={AUTH_LIMITS.nameMax}
-                  placeholder="Masukkan Username"
+                  placeholder="Masukkan Fullname"
                   value={fullName}
                   aria-invalid={Boolean(fieldErrors.fullName)}
                   aria-describedby={

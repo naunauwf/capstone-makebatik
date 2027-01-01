@@ -34,14 +34,14 @@ export const registerSchema = z
     fullName: z
       .string()
       .trim()
-      .min(1, 'Username wajib diisi.')
+      .min(1, 'Fullname wajib diisi.')
       .min(
         AUTH_LIMITS.nameMin,
-        `Username minimal ${AUTH_LIMITS.nameMin} karakter.`,
+        `Fullname minimal ${AUTH_LIMITS.nameMin} karakter.`,
       )
       .max(
         AUTH_LIMITS.nameMax,
-        `Username maksimal ${AUTH_LIMITS.nameMax} karakter.`,
+        `Fullname maksimal ${AUTH_LIMITS.nameMax} karakter.`,
       ),
     email: emailSchema,
     password: z
